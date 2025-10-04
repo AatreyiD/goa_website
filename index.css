@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.heading {
+    background-color: #3a710e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex: 1;
+    height: calc(100vh - 120px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 300px;
+    background-color: #f8f9fa;
+    border-right: 2px solid #dee2e6;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.layers-section,
+.controls-section {
+    background: white;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.layers-section h3,
+.controls-section h3 {
+    color: #495057;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.layer-list {
+    list-style: none;
+}
+
+.layer-item {
+    padding: 8px 12px;
+    margin: 5px 0;
+    background-color: #e9ecef;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.layer-item:hover {
+    background-color: #dee2e6;
+}
+
+.layer-item.active {
+    background-color: #005238;
+    color: white;
+    border-color: #005238;
+}
+
+.control-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.control-btn {
+    padding: 10px 15px;
+    background-color: #005843;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.control-btn:hover {
+    background-color: #00684e;
+}
+
+/* Map */
+.main {
+    flex: 1;
+    height: 100%;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+}
+
+/* Footer */
+.footer {
+    background-color: #1b927e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.footer-content1 p {
+    margin: 0;
+}
+
+.loading {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 5px;
+    z-index: 1000;
+}

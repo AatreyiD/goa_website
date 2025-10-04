@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Assignment</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+    <div class="heading">
+        <h3>CSS Assignment</h3>
+    </div>
+
+    <div class="loading" id="loading">
+        Loading map data...
+    </div>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="layers-section">
+                <h3>Layers</h3>
+                <ul class="layer-list">
+                    <li class="layer-item active" data-layer="goa">Goa</li>
+                    <li class="layer-item" data-layer="margao_buildings">Margao Buildings</li>
+                    <li class="layer-item" data-layer="margao_roads">Margao Roads</li>
+                </ul>
+            </div>
+
+            <div class="controls-section">
+                <h3>Map Controls</h3>
+                <div class="control-buttons">
+                    <button class="control-btn" id="zoomIn">Zoom In</button>
+                    <button class="control-btn" id="zoomOut">Zoom Out</button>
+                    <button class="control-btn" id="resetView">Reset View</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map container -->
+        <div class="main">
+            <div id="map"></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-content1">
+            <p>Aatreyi Dutt, 24070243059</p>
+        </div>
+    </div>
+
+    <!-- Libraries -->
+    <script src="https://unpkg.com/shpjs@4.0.4/dist/shp.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Custom JS -->
+    <script src="index.js"></script>
+</body>
+</html>
